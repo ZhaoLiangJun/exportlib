@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 exportlib：
 
   这是一个Linux 系统使用的共享库依赖导出工具，它能把可执行文件或者共享库的依赖库导出到当前目录下，方便程序的移植搬运。
